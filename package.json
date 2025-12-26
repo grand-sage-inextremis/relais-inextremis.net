@@ -1,0 +1,20 @@
+{
+	"name": "relais-inextremis.net",
+	"version": "0.1.0",
+	"description": "This is the repository of relais-inextremis.net",
+	"author": "Grand Sage InExtremis <grand.sage.inextremis@gmail.com>",
+	"license": "MIT",
+	"type": "module",
+	"main": "./server/dist/index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"homepage": "https://github.com/grand-sage-inextremis/relais-inextremis.net#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/grand-sage-inextremis/relais-inextremis.net.git"
+	},
+	"bugs": {
+		"url": "https://github.com/grand-sage-inextremis/relais-inextremis.net/issues"
+	}
+}
