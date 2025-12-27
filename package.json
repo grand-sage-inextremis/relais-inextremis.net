@@ -7,7 +7,11 @@
 	"type": "module",
 	"main": "./server/dist/index.js",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"start": "node ./server/dist/index.js",
+		"build": "tsc",
+		"clean": "rimraf ./server/dist/",
+		"dev": "concurrently --names tsc,node --prefix-colors blue,green --kill-others-on-fail 'tsc --watch' 'node --watch ./server/dist/index.js'"
 	},
 	"homepage": "https://github.com/grand-sage-inextremis/relais-inextremis.net#readme",
 	"repository": {
@@ -16,5 +20,13 @@
 	},
 	"bugs": {
 		"url": "https://github.com/grand-sage-inextremis/relais-inextremis.net/issues"
+	},
+	"devDependencies": {
+		"@types/node": "^25.0.3",
+		"concurrently": "^9.2.1",
+		"cross-env": "^10.1.0",
+		"dotenv": "^17.2.3",
+		"rimraf": "^6.1.2",
+		"typescript": "^5.9.3"
 	}
 }
