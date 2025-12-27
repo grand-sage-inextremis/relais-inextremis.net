@@ -22,11 +22,15 @@
 		"url": "https://github.com/grand-sage-inextremis/relais-inextremis.net/issues"
 	},
 	"devDependencies": {
+		"@types/express": "^5.0.6",
 		"@types/node": "^25.0.3",
 		"concurrently": "^9.2.1",
 		"cross-env": "^10.1.0",
 		"dotenv": "^17.2.3",
 		"rimraf": "^6.1.2",
 		"typescript": "^5.9.3"
+	},
+	"dependencies": {
+		"express": "^5.2.1"
 	}
 }
