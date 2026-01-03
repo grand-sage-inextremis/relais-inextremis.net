@@ -1,0 +1,20 @@
+[
+	{
+		"id": "social-media1-name",
+		"url": "/social-media1-url",
+		"logo": "social-media1-logo.svg",
+		"pseudo": "my-pseudo1"
+	},
+	{
+		"id": "social-media2-name",
+		"url": "/social-media2-url",
+		"logo": "social-media2-logo.svg",
+		"pseudo": "my-pseudo2"
+	},
+	{
+		"id": "social-media3-name",
+		"url": "/social-media3-url",
+		"logo": "social-media3-logo.svg",
+		"pseudo": "my-pseudo3"
+	}
+]

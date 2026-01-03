@@ -1,3 +1,12 @@
+# Assets build
+public
+
+# Development directories
+img_
+img__
+data_
+data__
+
 # Logs
 logs
 *.log

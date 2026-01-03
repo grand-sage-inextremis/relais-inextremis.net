@@ -1,0 +1,19 @@
+body {
+	display: flex;
+	flex-flow: column nowrap;
+	min-height: 100vh;
+
+	background-color: #ccc;
+}
+
+
+
+.topbar, .footer {
+	flex-grow: 0;
+}
+
+
+
+.page-center {
+	flex-grow: 1;
+}

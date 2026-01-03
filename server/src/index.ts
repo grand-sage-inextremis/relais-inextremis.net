@@ -1,5 +1,6 @@
 import 'dotenv/config';
 import express from 'express';
+import router from './router.js';
 
 
 
@@ -24,14 +25,8 @@ if (process.env.NODE_HOSTNAME)
 
 
 
-app.get('/', function (req, res)
-{
-	res.status(200).send("Homepage");
-});
+app.set('view engine', 'ejs');
 
+app.use('/', router);
 
-
-app.listen(PORT, HOSTNAME, function ()
-{
-	console.log('Server running...');
-});
+app.listen(PORT, HOSTNAME, () => console.log(`Server running on ${HOSTNAME}:${PORT}...`));

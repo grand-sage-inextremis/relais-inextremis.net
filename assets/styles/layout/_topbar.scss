@@ -1,0 +1,21 @@
+@use '../utils/colors';
+@use '../utils/shadows';
+
+
+
+.topbar {
+	background-color: colors.$primary-color;
+	color: #fff;
+	box-shadow: shadows.$thin-bottom-shadow;
+}
+
+
+
+.topbar__title {
+	display: block;
+	padding: 0.7rem 0;
+
+	font-size: 1.2rem;
+	font-weight: 800;
+	text-align: center;
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title><%= locals.title ? `${locals.title} - ` : "" %>Relais InExtremis</title>
+	<link rel="stylesheet" href="/assets/css/index.css">
+</head>
+<body>
+
+	<header class="topbar">
+		<h1 class="topbar__title"><a href="/"><span class="large-letter">R</span>elais <span class="large-letter">I</span>n<span class="large-letter">E</span>xtremis</a></h1>
+	</header>
+
+	<div class="page-center">
+		<%- include(`./${locals.page}.ejs`, locals) %>
+	</div>
+
+	<footer class="footer">
+
+		<section class="footer__section footer__section--social-media">
+			<h2 class="footer__title">
+				<span class="footer__title-text footer__title-text--social-media">Réseaux sociaux</span>
+			</h2>
+			<ul>
+
+<%
+				for (let socialMedia of locals.socialMedia)
+				{
+					if (socialMedia.url && socialMedia.logo && socialMedia.pseudo)
+					{
+%>
+
+						<li>
+							<a class="footer__link footer__link--social-media" href="<%- socialMedia.url %>" target="_blank">
+								<span class="footer__link-text footer__link-text--social-media">
+									<img class="footer__social-media-icon" src="/assets/img/<%- socialMedia.logo %>" alt="" height="16">
+									<span class="footer__social-media-id"><%- socialMedia.pseudo %></span>
+								</span>
+							</a>
+						</li>
+
+<%
+					}
+				}
+%>
+				
+			</ul>
+		</section>
+
+		<section class="footer__section footer__section--useful-link">
+			<h2 class="footer__title">
+				<span class="footer__title-text footer__title-text--useful-link">Liens utiles</span>
+			</h2>
+			<ul>
+				<li>
+					<a class="footer__link footer__link--useful-link" href="#">
+						<span class="footer__link-text footer__link-text--useful-link">Plan du site</span>
+					</a>
+				</li>
+				<li>
+					<a class="footer__link footer__link--useful-link" href="#">
+						<span class="footer__link-text footer__link-text--useful-link">Mentions légales</span>
+					</a>
+				</li>
+				<li>
+					<a class="footer__link footer__link--useful-link" href="#">
+						<span class="footer__link-text footer__link-text--useful-link">Me contacter</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+	</footer>
+	
+</body>
+</html>

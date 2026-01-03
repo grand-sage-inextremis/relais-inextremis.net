@@ -1,0 +1,23 @@
+[
+	{
+		"id": "section1-id",
+		"title": "Title of the section 1",
+		"description": "This is a short description of the section 1",
+		"img": "section1-img.svg"
+	
+	},
+	{
+		"id": "section2-id",
+		"title": "Title of the section 2",
+		"description": "This is a short description of the section 2",
+		"img": "section2-img.svg"
+	
+	},
+	{
+		"id": "section3-id",
+		"title": "Title of the section 3",
+		"description": "This is a short description of the section 3",
+		"img": "section3-img.svg"
+	
+	}
+]
