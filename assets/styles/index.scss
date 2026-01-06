@@ -4,9 +4,8 @@
 @use './base/text';
 
 @use './components/card';
+@use './components/info-list';
 
 @use './layout/page';
 @use './layout/topbar';
 @use './layout/footer';
-
-@use './pages/homepage';

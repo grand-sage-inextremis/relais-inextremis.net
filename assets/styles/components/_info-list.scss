@@ -1,0 +1,138 @@
+@use '../utils/colors';
+@use '../utils/shadows';
+
+
+
+.info-list {
+	display: block;
+	margin: 0.5rem max(8vw, 2rem) 2rem;
+	width: fit-content;
+
+	background-color: #fff;
+	box-shadow: shadows.$very-thin-shadow;
+}
+
+
+
+.info-list__title {
+	display: block;
+	padding: 1rem 1.4rem;
+
+	font-size: 1.2rem;
+	font-weight: 600;
+
+	background-color: colors.$primary-color;
+	color: #fff;
+}
+
+
+
+.info-list__key {
+	display: block;
+	font-weight: 600;
+	color: colors.$primary-color;
+}
+
+
+
+.info-list__value {
+	display: block;
+
+
+
+	&--link {
+		font-style: italic;
+		text-decoration: underline;
+		color: colors.$primary-color--darker;
+
+		cursor: pointer;
+	}
+
+
+
+	&--tel {
+		font-weight: 600;
+		text-decoration: underline;
+		color: colors.$primary-color--darker;
+
+		cursor: pointer;
+	}
+}
+
+
+
+@media (max-width: 40rem) and (not (width: 40rem))
+{
+	.info-list__list {
+		display: block;
+		padding-bottom: 1px;
+	}
+
+
+
+	.info-list__row {
+		display: block;
+		margin: 1.5rem;
+	}
+
+
+
+	.info-list__key {
+		margin-bottom: 0.5rem;
+	}
+
+
+
+	.info-list__value {
+		margin-left: 2rem;
+	}
+}
+
+
+
+@media (min-width: 40rem)
+{
+	.info-list__list {
+		display: grid;
+		grid-template-columns: repeat(2, auto);
+	}
+
+
+
+	.info-list__row {
+		display: contents;
+	}
+
+
+
+	.info-list__row:nth-child(even) > *
+	{
+		background-color: colors.$primary-color--very-light;
+	}
+
+
+
+	.info-list__key {
+		display: block;
+		padding: 1rem 2rem 1rem 1.5rem;
+	}
+
+
+
+	.info-list__value {
+		display: block;
+		padding: 1rem 1.5rem 1rem 1rem;
+	}
+
+
+
+	.info-list__row:first-child > * {
+		padding-top: 1.5rem;
+	}
+
+
+
+	.info-list__row:last-child > * {
+		padding-bottom: 1.5rem;
+	}
+}

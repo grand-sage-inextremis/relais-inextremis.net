@@ -1,0 +1,61 @@
+<main>
+
+	<h1 class="headline">Mentions légales</h1>
+
+<%
+	if (
+		locals.mentionsLegales
+		&& locals.mentionsLegales.hebergeur
+		&& locals.mentionsLegales.hebergeur.denomination
+		&& locals.mentionsLegales.hebergeur.formeJuridique
+		&& locals.mentionsLegales.hebergeur.adressePostale
+		&& locals.mentionsLegales.hebergeur.tel
+		&& locals.mentionsLegales.hebergeur.website
+		&& locals.mentionsLegales.hebergeur.lienVersInfosLegales
+	)
+	{
+		let { denomination, formeJuridique, adressePostale, tel, website, lienVersInfosLegales } = locals.mentionsLegales.hebergeur;
+
+		let tel_withWhitespaces = tel[0] + tel[1] + ' ' + tel[2] + tel[3] + ' ' + tel[4] + tel[5] + ' ' + tel[6] + tel[7] + ' ' + tel[8] + tel[9];
+%>
+
+		<div class="info-list">
+			<h2 class="info-list__title">Informations sur l'hébergeur web</h2>
+			<dl class="info-list__list">
+				<div class="info-list__row">
+				<dt class="info-list__key">Dénomination sociale</dt>
+				<dd class="info-list__value"><%- denomination %></dd>
+				</div>
+
+				<div class="info-list__row">
+					<dt class="info-list__key">Forme juridique</dt>
+					<dd class="info-list__value"><%- formeJuridique %></dd>
+				</div>
+				
+				<div class="info-list__row">
+					<dt class="info-list__key">Adresse postale</dt>
+					<dd class="info-list__value"><%- adressePostale %></dd>
+				</div>
+				
+				<div class="info-list__row">
+					<dt class="info-list__key">Téléphone</dt>
+					<dd class="info-list__value info-list__value--tel"><a href="tel:<%- tel %>"><%- tel_withWhitespaces %></a></dd>
+				</div>
+				
+				<div class="info-list__row">
+					<dt class="info-list__key">Site web de l'hébergeur</dt>
+					<dd class="info-list__value info-list__value--link"><a href="<%- website %>" target="_blank"><%- website %></a></dd>
+				</div>
+				
+				<div class="info-list__row">
+					<dt class="info-list__key">Liens vers l'Annuaire des Entreprises</dt>
+					<dd class="info-list__value info-list__value--link"><a href="<%- lienVersInfosLegales %>" target="_blank"><%- lienVersInfosLegales %></a></dd>
+				</div>
+			</dl>
+		</div>
+
+<%
+	}
+%>
+
+</main>

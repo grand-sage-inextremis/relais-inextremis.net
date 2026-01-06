@@ -1,9 +1,13 @@
+@use '../utils/colors';
+
+
+
 body {
 	display: flex;
 	flex-flow: column nowrap;
 	min-height: 100vh;
 
-	background-color: #ccc;
+	background-color: #e8e5e5;
 }
 
 
@@ -16,4 +20,22 @@ body {
 
 .page-center {
 	flex-grow: 1;
+}
+
+
+
+.headline {
+	display: block;
+	padding: 2.5rem 3rem;
+
+	font-size: 1.8rem;
+	font-weight: 600;
+
+	color: colors.$primary-color--darker;
+
+
+
+	&--center {
+		text-align: center;
+	}
 }

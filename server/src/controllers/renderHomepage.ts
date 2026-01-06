@@ -3,26 +3,6 @@ import type { Request, Response } from 'express';
 
 
 
-interface Section
-{
-	id: string;
-	title: string;
-	description: string;
-	img: string;
-}
-
-
-
-interface SocialMedia
-{
-	id: string;
-	url: string;
-	logo: string;
-	pseudo: string;
-}
-
-
-
 export async function renderHomepage(req: Request, res: Response)
 {
 	let socialMedia = JSON.parse(await readFile('./data/social-media.json', 'utf-8')) as Array<SocialMedia>;
