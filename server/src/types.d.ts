@@ -29,3 +29,17 @@ interface MentionsLegales
 		lienVersInfosLegales: string;
 	}
 }
+
+
+
+interface Contact {
+	emails: {
+		main: {
+			address: string;
+			objects: Array<{
+				object: string;
+				useCase: string;
+			}>
+		}
+	}
+}

@@ -1,0 +1,48 @@
+<main>
+	<h1 class="headline">Me contacter</h1>
+
+<%
+	if (
+		locals.contact
+		&& locals.contact.emails
+		&& locals.contact.emails.main
+		&& locals.contact.emails.main.address
+		&& locals.contact.emails.main.objects
+	)
+	{
+		let { address, objects } = locals.contact.emails.main;
+
+		objects = objects.filter(object => (object.object && object.useCase));
+
+%>
+
+		<div class="direct-content">
+			<p class="direct-content__text">Vous pouvez me contacter par e-mail : <a class="direct-content__email" href="mailto:<%- address %>"><%- address %></a>.</p>
+			<p class="direct-content__text">Pour simplifier le traitement des e-mails, je vous prie d'utiliser l'un des objets suivants :</p>
+		</div>
+		<div class="info-list">
+			<dl class="info-list__list">
+
+<%
+				for (let { object, useCase } of objects)
+				{
+%>
+
+					<div class="info-list__row">
+						<dt class="info-list__key">Objet : <%- object %></dt>
+						<dd class="info-list__value"><%- useCase %></dd>
+					</div>
+
+<%
+				}
+%>
+
+			</dl>
+		</div>
+
+<%
+	}
+%>
+
+	
+</main>

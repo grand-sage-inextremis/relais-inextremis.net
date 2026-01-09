@@ -1,0 +1,17 @@
+{
+	"emails": {
+		"main": {
+			"address": "my.main.address@domain.com",
+			"objects": [
+				{
+					"object": "OBJECT NO 1",
+					"useCase": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+				},
+				{
+					"object": "OBJECT NO 2",
+					"useCase": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+				}
+			]
+		}
+	}
+}
