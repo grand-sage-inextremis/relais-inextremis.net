@@ -7,21 +7,18 @@
 <%
 		for (let section of locals.sections)
 		{
-			if (section.id && section.img && section.title)
-			{
 %>
 
-				<article class="card card--link" style="--img-url: url('/assets/img/<%- section.img %>')">
-					<a class="card__link" href="#"></a>
-					<div class="card__img"></div>
-					<div class="card__text">
-						<h2 class="card__title"><%- section.title %></h2>
-						<p class="card__description"><%- section.description %></p>
-					</div>
-				</article>
+			<article class="card card--link" style="--img-url: url('/assets/img/<%- section.img %>')">
+				<a class="card__link" href="#"></a>
+				<div class="card__img"></div>
+				<div class="card__text">
+					<h2 class="card__title"><%- section.title %></h2>
+					<p class="card__description"><%- section.description %></p>
+				</div>
+			</article>
 
 <%
-			}
 		}
 %>
 

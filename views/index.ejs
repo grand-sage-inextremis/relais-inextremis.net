@@ -27,21 +27,18 @@
 <%
 				for (let socialMedia of locals.socialMedia)
 				{
-					if (socialMedia.url && socialMedia.logo && socialMedia.pseudo)
-					{
 %>
 
-						<li>
-							<a class="footer__link footer__link--social-media" href="<%- socialMedia.url %>" target="_blank">
-								<span class="footer__link-text footer__link-text--social-media">
-									<img class="footer__social-media-icon" src="/assets/img/<%- socialMedia.logo %>" alt="" height="16">
-									<span class="footer__social-media-id"><%- socialMedia.pseudo %></span>
-								</span>
-							</a>
-						</li>
+					<li>
+						<a class="footer__link footer__link--social-media" href="<%- socialMedia.url %>" target="_blank">
+							<span class="footer__link-text footer__link-text--social-media">
+								<img class="footer__social-media-icon" src="/assets/img/<%- socialMedia.logo %>" alt="" height="16">
+								<span class="footer__social-media-id"><%- socialMedia.pseudo %></span>
+							</span>
+						</a>
+					</li>
 
 <%
-					}
 				}
 %>
 				
