@@ -1,5 +1,6 @@
-# Assets build
+# Generated files on build
 public
+*.static.html
 
 # Development directories
 img_

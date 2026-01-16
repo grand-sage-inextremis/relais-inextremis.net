@@ -16,6 +16,10 @@ export interface MentionsLegales
 
 
 
+export type ExtendedMentionsLegales = MentionsLegales & { hebergeur: { telWithWhitespaces: string } };
+
+
+
 export const MentionsLegalesManager = {
 
 	convertToMentionsLegales(obj: any): MentionsLegales | null
@@ -44,11 +48,45 @@ export const MentionsLegalesManager = {
 
 
 
-	async get(): Promise< MentionsLegales | null >
+	async get(): Promise< ExtendedMentionsLegales | null >
 	{
 		try {
 			let fileContent = JSON.parse(await readFile('./data/mentions-legales.json', 'utf-8'));
-			return MentionsLegalesManager.convertToMentionsLegales(fileContent);
+			let mentionsLegales = MentionsLegalesManager.convertToMentionsLegales(fileContent);
+
+			if (!mentionsLegales)
+			{
+				return null;
+			}
+
+			let tel = mentionsLegales.hebergeur.tel;
+			let telWithWhitespaces: string;
+			let extendedHebergeur: typeof mentionsLegales.hebergeur & { telWithWhitespaces: string };
+			let extendedMentionsLegales: ExtendedMentionsLegales;
+
+
+			if (tel.length === 12)
+			{
+				telWithWhitespaces = tel[0] + tel[1] + tel[2] + ' ' + tel[3] + ' ' + tel[4] + tel[5] + ' ' + tel[6] + tel[7] + ' ' + tel[8] + tel[9] + ' ' + tel[10] + tel[11];
+			}
+			else {
+				telWithWhitespaces = tel[0] + tel[1] + ' ' + tel[2] + tel[3] + ' ' + tel[4] + tel[5] + ' ' + tel[6] + tel[7] + ' ' + tel[8] + tel[9];
+			}
+
+
+			extendedHebergeur = {
+				...mentionsLegales.hebergeur,
+				telWithWhitespaces
+			}
+
+
+			extendedMentionsLegales = {
+				...mentionsLegales,
+				hebergeur: extendedHebergeur
+			};
+
+
+			return extendedMentionsLegales;
 		}
 		catch (error)
 		{

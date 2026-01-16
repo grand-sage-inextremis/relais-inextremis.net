@@ -1,0 +1,26 @@
+<section class="footer__section footer__section--social-media">
+	<h2 class="footer__title">
+		<span class="footer__title-text footer__title-text--social-media">Réseaux sociaux</span>
+	</h2>
+	<ul>
+
+<%
+		for (let socialMedia of locals.socialMedia)
+		{
+%>
+
+			<li>
+				<a class="footer__link footer__link--social-media" href="<%- socialMedia.url %>" target="_blank">
+					<span class="footer__link-text footer__link-text--social-media">
+						<img class="footer__social-media-icon" src="/assets/img/<%- socialMedia.logo %>" alt="" height="16">
+						<span class="footer__social-media-id"><%- socialMedia.pseudo %></span>
+					</span>
+				</a>
+			</li>
+
+<%
+		}
+%>
+
+	</ul>
+</section>
