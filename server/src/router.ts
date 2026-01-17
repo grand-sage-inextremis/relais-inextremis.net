@@ -1,7 +1,6 @@
 import express from 'express';
 import { renderHomepage } from './controllers/renderHomepage.js';
-import { renderMentionsLegales } from './controllers/renderMentionsLegales.js';
-import { renderContactPage } from './controllers/renderContactPage.js';
+import { renderContactPage, renderMentionsLegales } from './controllers/staticPagesControllers.js';
 
 
 
