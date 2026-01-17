@@ -12,7 +12,7 @@ export async function renderContactPage(req: Request, res: Response)
 
 
 
-export async function renderMentionsLegales(req: Request, res: Response)
+export async function renderMentionsLegalesPage(req: Request, res: Response)
 {
 	res.render('./index.ejs', {
 		title: "Mentions légales",
