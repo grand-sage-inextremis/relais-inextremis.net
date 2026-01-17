@@ -13,7 +13,8 @@ function compileEJSFile<T extends Record<string, unknown>>(filename: string, dat
 	{
 		if (err)
 		{
-			throw err;
+			console.error(err);
+			return;
 		}
 
 		fs.writeFileSync(`./views/${filename}.static.html`, HTMLResult, 'utf-8');
@@ -49,7 +50,8 @@ if (process.argv.includes('--watch'))
 	{
 		if (!filename)
 		{
-			throw '';
+			console.error('NO_FILENAME');
+			return;
 		}
 
 		if (filename.endsWith('.static.ejs'))
