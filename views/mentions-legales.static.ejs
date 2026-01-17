@@ -1,5 +1,5 @@
 <%
-	let { denomination, formeJuridique, adressePostale, tel, telWithWhitespaces, website, lienVersInfosLegales } = locals.mentionsLegales.hebergeur;
+	let { denomination, formeJuridique, adressePostale, tel, tel_withoutWhitespaces, website, lienVersInfosLegales } = locals.extendedHostingProvider;
 %>
 
 <main>
@@ -25,7 +25,7 @@
 			
 			<div class="info-list__row">
 				<dt class="info-list__key">Téléphone</dt>
-				<dd class="info-list__value info-list__value--tel"><a href="tel:<%- tel %>"><%- telWithWhitespaces %></a></dd>
+				<dd class="info-list__value info-list__value--tel"><a href="tel:<%- tel_withoutWhitespaces %>"><%- tel %></a></dd>
 			</div>
 			
 			<div class="info-list__row">

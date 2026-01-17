@@ -2,7 +2,7 @@ import fs from 'fs';
 import ejs from 'ejs';
 
 import { ContactManager } from './dataManagers/ContactManager.js';
-import { MentionsLegalesManager } from './dataManagers/MentionsLegalesManager.js';
+import { HostingProviderManager } from './dataManagers/HostingProviderManager.js';
 import { SocialMediaManager } from './dataManagers/SocialMediaManager.js';
 
 
@@ -25,7 +25,7 @@ function compileEJSFile<T extends Record<string, unknown>>(filename: string, dat
 
 
 let contact = await ContactManager.get();
-let mentionsLegales = await MentionsLegalesManager.get();
+let extendedHostingProvider = await HostingProviderManager.getExtended();
 let socialMedia = await SocialMediaManager.getAll();
 
 
@@ -33,7 +33,7 @@ let socialMedia = await SocialMediaManager.getAll();
 function buildStaticViews()
 {
 	compileEJSFile('contact', { contact });
-	compileEJSFile('mentions-legales', { mentionsLegales });
+	compileEJSFile('mentions-legales', { extendedHostingProvider });
 	compileEJSFile('social-media', { socialMedia });
 }
 

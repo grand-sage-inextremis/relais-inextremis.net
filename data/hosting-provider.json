@@ -1,0 +1,8 @@
+{
+	"name": "Name of the hosting provider",
+	"legalStatus": "Legal status of the hosting provider",
+	"address": "Address of the hosting provider",
+	"tel": "01 23 45 67 89",
+	"website": "https://website-of-the-hosting-provider.com/",
+	"linkToAllLegalInformations": "https://annuaire-entreprises.data.gouv.fr/entreprise/the-hosting-provider"
+}
