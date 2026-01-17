@@ -1,5 +1,5 @@
 <%
-	let { denomination, formeJuridique, adressePostale, tel, tel_withoutWhitespaces, website, lienVersInfosLegales } = locals.extendedHostingProvider;
+	let { name, legalStatus, address, tel, tel_withoutWhitespaces, website, linkToAllLegalInformations } = locals.extendedHostingProvider;
 %>
 
 <main>
@@ -10,17 +10,17 @@
 		<dl class="info-list__list">
 			<div class="info-list__row">
 			<dt class="info-list__key">Dénomination sociale</dt>
-			<dd class="info-list__value"><%- denomination %></dd>
+			<dd class="info-list__value"><%- name %></dd>
 			</div>
 
 			<div class="info-list__row">
 				<dt class="info-list__key">Forme juridique</dt>
-				<dd class="info-list__value"><%- formeJuridique %></dd>
+				<dd class="info-list__value"><%- legalStatus %></dd>
 			</div>
 			
 			<div class="info-list__row">
 				<dt class="info-list__key">Adresse postale</dt>
-				<dd class="info-list__value"><%- adressePostale %></dd>
+				<dd class="info-list__value"><%- address %></dd>
 			</div>
 			
 			<div class="info-list__row">
@@ -35,7 +35,7 @@
 			
 			<div class="info-list__row">
 				<dt class="info-list__key">Liens vers l'Annuaire des Entreprises</dt>
-				<dd class="info-list__value info-list__value--link"><a href="<%- lienVersInfosLegales %>" target="_blank"><%- lienVersInfosLegales %></a></dd>
+				<dd class="info-list__value info-list__value--link"><a href="<%- linkToAllLegalInformations %>" target="_blank"><%- linkToAllLegalInformations %></a></dd>
 			</div>
 		</dl>
 	</div>
