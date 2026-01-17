@@ -9,7 +9,7 @@ export interface HostingProvider
 	address: string;
 	tel: string;
 	website: string;
-	linkToAllLegalInformations: string;
+	linkToAllLegalInformation: string;
 }
 
 
@@ -33,8 +33,8 @@ export const HostingProviderManager = {
 			&& obj.tel.length > 0
 			&& typeof obj.website === 'string'
 			&& obj.website.length > 0
-			&& typeof obj.linkToAllLegalInformations === 'string'
-			&& obj.linkToAllLegalInformations.length > 0
+			&& typeof obj.linkToAllLegalInformation === 'string'
+			&& obj.linkToAllLegalInformation.length > 0
 		)
 		{
 			return obj as HostingProvider;
