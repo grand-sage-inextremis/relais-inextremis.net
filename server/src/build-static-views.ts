@@ -25,14 +25,12 @@ function compileEJSFile<T extends Record<string, unknown>>(filename: string, dat
 
 
 
-let contact = await ContactManager.get();
-let extendedHostingProvider = await HostingProviderManager.getExtended();
-let socialMedia = await SocialMediaManager.getAll();
-
-
-
-function buildStaticViews()
+async function buildStaticViews()
 {
+	let contact = await ContactManager.get();
+	let extendedHostingProvider = await HostingProviderManager.getExtended();
+	let socialMedia = await SocialMediaManager.getAll();
+
 	compileEJSFile('contact', { contact });
 	compileEJSFile('mentions-legales', { extendedHostingProvider });
 	compileEJSFile('social-media', { socialMedia });
