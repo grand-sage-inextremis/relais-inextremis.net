@@ -57,4 +57,17 @@ if (process.argv.includes('--watch'))
 			buildStaticViews();
 		}
 	});
+
+
+
+	fs.watch('./data/', 'utf-8', function (event, filename)
+	{
+		if (!filename)
+		{
+			console.error('NO_FILENAME');
+			return;
+		}
+
+		buildStaticViews();
+	});
 }
