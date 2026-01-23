@@ -1,3 +1,7 @@
+@use '../utils/text';
+
+
+
 body {
 	font-size: 1rem;
 	font-family: 'Noto Sans';
@@ -6,4 +10,22 @@ body {
 	text-decoration: none;
 
 	color: #000;
+}
+
+
+
+.title {
+	@include text.title;
+}
+
+
+
+.link {
+	@include text.link;
+}
+
+
+
+.tel {
+	@include text.tel;
 }

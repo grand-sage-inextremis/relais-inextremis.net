@@ -1,0 +1,38 @@
+@use '../utils/colors';
+@use '../utils/text';
+
+
+
+.info-table {
+	display: grid;
+	grid-template-columns: repeat(2, auto);
+}
+
+
+
+.info-table__row {
+	display: contents;
+}
+
+
+
+.info-table__row:nth-child(even) > *
+{
+	background-color: colors.$primary-color--very-light;
+}
+
+
+
+.info-table__key {
+	@include text.bold;
+
+	display: block;
+	padding: 1rem 2rem 1rem 1.5rem;
+}
+
+
+
+.info-table__value {
+	display: block;
+	padding: 1rem 1.5rem 1rem 1rem;
+}

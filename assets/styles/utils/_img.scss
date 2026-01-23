@@ -1,0 +1,8 @@
+@mixin img-as-background($img-url, $color: unset)
+{
+	background-image: $img-url;
+	background-position: 50% 50%;
+	background-size: 100%;
+	background-repeat: no-repeat;
+	background-color: $color;
+}

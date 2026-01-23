@@ -1,0 +1,33 @@
+.host-provider-data--table {
+	max-width: fit-content;
+}
+
+
+
+@media (max-width: 70rem) and (not (width: 70rem))
+{
+	.host-provider-data {
+		margin-left: auto;
+		margin-right: auto;
+	}
+}
+
+
+
+@media (min-width: 60rem) and (max-width: 70rem) and (not (width: 70rem))
+{
+	.mentions-legales__headline {
+		margin-left: calc(-24rem + 40vw);
+		margin-right: calc(-24rem + 40vw);
+	}
+}
+
+
+
+@media (min-width: 70rem)
+{
+	.mentions-legales__main {
+		margin-left: 7vw;
+		margin-right: 7vw;
+	}
+}

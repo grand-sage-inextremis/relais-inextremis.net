@@ -1,0 +1,40 @@
+@use '../utils/colors';
+
+
+
+@mixin title
+{
+	font-size: 1.1rem;
+	font-weight: 600;
+	color: colors.$primary-color;
+}
+
+
+
+@mixin bold
+{
+	font-weight: 600;
+	color: colors.$primary-color;
+}
+
+
+
+@mixin link
+{
+	font-style: italic;
+	text-decoration: underline;
+	color: colors.$primary-color--darker;
+
+	cursor: pointer;
+}
+
+
+
+@mixin tel
+{
+	font-weight: 600;
+	text-decoration: underline;
+	color: colors.$primary-color--darker;
+
+	cursor: pointer;
+}

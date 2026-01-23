@@ -1,6 +1,10 @@
+@use '../utils/text';
+
+
+
 .direct-content {
 	display: block;
-	margin: 0 3rem 2rem;
+	margin-bottom: 2.2rem;
 
 	font-size: 1.1rem;
 }
@@ -10,13 +14,4 @@
 .direct-content__text {
 	display: block;
 	margin-bottom: 1rem;
-}
-
-
-
-.direct-content__email {
-	font-style: italic;
-	text-decoration: underline;
-
-	cursor: pointer;
 }

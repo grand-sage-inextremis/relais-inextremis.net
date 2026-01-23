@@ -26,7 +26,7 @@ body {
 
 .headline {
 	display: block;
-	padding: 2.5rem 3rem;
+	margin: 0 1rem 2.5rem;
 
 	font-size: 1.8rem;
 	font-weight: 600;
@@ -38,4 +38,11 @@ body {
 	&--center {
 		text-align: center;
 	}
+}
+
+
+
+main {
+	display: block;
+	padding: 2.5rem 5.5vw;
 }

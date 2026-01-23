@@ -6,21 +6,21 @@
 	<h1 class="headline">Me contacter</h1>
 
 	<div class="direct-content">
-		<p class="direct-content__text">Vous pouvez me contacter par e-mail : <a class="direct-content__email" href="mailto:<%- address %>"><%- address %></a>.</p>
-		<p class="direct-content__text">Pour simplifier le traitement des e-mails, je vous prie d'utiliser l'un des objets suivants :</p>
+		<p class="direct-content__text">Vous pouvez me contacter par e-mail&nbsp;: <a class="link" href="mailto:<%- address %>"><%- address %></a>.</p>
+		<p class="direct-content__text">Pour simplifier le traitement des e-mails, je vous prie d'utiliser l'un des objets suivants&nbsp;:</p>
 	</div>
 
-	<div class="info-list">
-		<dl class="info-list__list">
+	<div class="frame email-objects">
+		<dl class="email-objects__content">
 
 <%
 			for (let { object, useCase } of objects)
 			{
 %>
 
-				<div class="info-list__row">
-					<dt class="info-list__key">Objet : <%- object %></dt>
-					<dd class="info-list__value"><%- useCase %></dd>
+				<div class="email-objects__object info-list__row">
+					<dt class="email-objects__text info-list__key">Objet&nbsp;: <%- object %></dt>
+					<dd class="email-objects__use-case info-list__value"><%- useCase %></dd>
 				</div>
 
 <%

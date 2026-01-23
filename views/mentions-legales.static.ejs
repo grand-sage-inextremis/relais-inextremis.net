@@ -2,40 +2,40 @@
 	let { name, legalStatus, address, tel, tel_withoutWhitespaces, website, linkToAllLegalInformation } = locals.extendedHostingProvider;
 %>
 
-<main>
-	<h1 class="headline">Mentions légales</h1>
+<main class="mentions-legales__main">
+	<h1 class="headline mentions-legales__headline">Mentions légales</h1>
 
-	<div class="info-list">
-		<h2 class="info-list__title">Informations sur l'hébergeur web</h2>
-		<dl class="info-list__list">
-			<div class="info-list__row">
-			<dt class="info-list__key">Dénomination sociale</dt>
-			<dd class="info-list__value"><%- name %></dd>
+	<div class="host-provider-data frame">
+		<h2 class="host-provider-data__header frame__header">Informations sur l'hébergeur web</h2>
+		<dl class="host-provider-data__list info-list">
+			<div class="host-provider-data__row info-list__row">
+			<dt class="host-provider-data__key info-list__key">Dénomination sociale</dt>
+			<dd class="host-provider-data__value info-list__value"><%- name %></dd>
 			</div>
 
-			<div class="info-list__row">
-				<dt class="info-list__key">Forme juridique</dt>
-				<dd class="info-list__value"><%- legalStatus %></dd>
+			<div class="host-provider-data__row info-list__row">
+				<dt class="host-provider-data__key info-list__key">Forme juridique</dt>
+				<dd class="host-provider-data__value info-list__value"><%- legalStatus %></dd>
 			</div>
 			
-			<div class="info-list__row">
-				<dt class="info-list__key">Adresse postale</dt>
-				<dd class="info-list__value"><%- address %></dd>
+			<div class="host-provider-data__row info-list__row">
+				<dt class="host-provider-data__key info-list__key">Adresse postale</dt>
+				<dd class="host-provider-data__value info-list__value"><%- address %></dd>
 			</div>
 			
-			<div class="info-list__row">
-				<dt class="info-list__key">Téléphone</dt>
-				<dd class="info-list__value info-list__value--tel"><a href="tel:<%- tel_withoutWhitespaces %>"><%- tel %></a></dd>
+			<div class="host-provider-data__row info-list__row">
+				<dt class="host-provider-data__key info-list__key">Téléphone</dt>
+				<dd class="host-provider-data__value info-list__value tel"><a href="tel:<%- tel_withoutWhitespaces %>"><%- tel %></a></dd>
 			</div>
 			
-			<div class="info-list__row">
-				<dt class="info-list__key">Site web de l'hébergeur</dt>
-				<dd class="info-list__value info-list__value--link"><a href="<%- website %>" target="_blank"><%- website %></a></dd>
+			<div class="host-provider-data__row info-list__row">
+				<dt class="host-provider-data__key info-list__key">Site web de l'hébergeur</dt>
+				<dd class="host-provider-data__value info-list__value link"><a href="<%- website %>" target="_blank"><%- website %></a></dd>
 			</div>
 			
-			<div class="info-list__row">
-				<dt class="info-list__key">Liens vers l'Annuaire des Entreprises</dt>
-				<dd class="info-list__value info-list__value--link"><a href="<%- linkToAllLegalInformation %>" target="_blank"><%- linkToAllLegalInformation %></a></dd>
+			<div class="host-provider-data__row info-list__row">
+				<dt class="host-provider-data__key info-list__key">Liens vers l'Annuaire des Entreprises</dt>
+				<dd class="host-provider-data__value info-list__value link"><a href="<%- linkToAllLegalInformation %>" target="_blank"><%- linkToAllLegalInformation %></a></dd>
 			</div>
 		</dl>
 	</div>

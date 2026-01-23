@@ -2,19 +2,19 @@
 
 	<p class="headline headline--center">Trouvez ici l'information que vous recherchez&nbsp;!</p>
 
-	<div class="card-grid card-grid--horizontal--with-description">
+	<div class="section-card-grid section-card-grid--header">
 
 <%
 		for (let section of locals.sections)
 		{
 %>
 
-			<article class="card card--link" style="--img-url: url('/assets/img/<%- section.img %>')">
-				<a class="card__link" href="#"></a>
-				<div class="card__img"></div>
-				<div class="card__text">
-					<h2 class="card__title"><%- section.title %></h2>
-					<p class="card__description"><%- section.description %></p>
+			<article class="section-card frame frame--link" style="--img-url: url('/assets/img/<%- section.img %>')">
+				<a class="section-card__link frame__link" href="#"></a>
+				<div class="section-card__icon hidden"></div>
+				<div class="section-card__text">
+					<h2 class="section-card__title frame__header frame__header--icon"><%- section.title %></h2>
+					<p class="section-card__description frame__content"><%- section.description %></p>
 				</div>
 			</article>
 
