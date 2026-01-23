@@ -32,6 +32,7 @@ export default defineConfig({
 				}
 			}
 		},
+		minify: process.env.NODE_ENV !== 'development',
 		cssMinify: process.env.NODE_ENV !== 'development'
 	},
 	plugins: [
